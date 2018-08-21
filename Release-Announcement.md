@@ -10,7 +10,7 @@ After days of development and testing, I am thrilled to announce that the unoffi
 
 <https://snapcraft.io/tidy-brlin>
 
-Tidy, or HTML Tidy, is an HTML parser and pretty printer developed by Dave Raggett et. al., [insert introduction here].
+Tidy, or HTML Tidy, is an HTML parser and pretty printer developed by Dave Raggett et. al., it can validate HTML/XML documents and beautify it with fine-grained customization.
 
 [Motivation of snapping the application].  [Additional information about the snap].
 
