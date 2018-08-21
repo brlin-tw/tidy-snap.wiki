@@ -6,11 +6,11 @@
 * [ ] [Ubuntu 正體中文站]()
 
 ## English ##
-After [time period of development] of development and testing, I am thrilled to announce that the unofficial packaging work of [Project] has finally reached its end.
+After days of development and testing, I am thrilled to announce that the unofficial packaging work of Tidy has finally reached its end.
 
-<https://snapcraft.io/_snap_name_>
+<https://snapcraft.io/tidy-brlin>
 
-[Project] is a [Project Summary] developed by [Lead Developer] et. al., [insert introduction here].
+Tidy, or HTML Tidy, is an HTML parser and pretty printer developed by Dave Raggett et. al., [insert introduction here].
 
 [Motivation of snapping the application].  [Additional information about the snap].
 
