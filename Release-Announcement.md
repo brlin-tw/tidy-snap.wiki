@@ -44,7 +44,7 @@ or create a new topic under `snap` category in the Snapcraft Forums
 <https://forum.snapcraft.io/t/join-snapcrafters/1325>
 
 ## Taiwanese Chinese ##
-經過數週的開發與測試，我很高興地宣佈Tidy的非官方Snap軟體包的打包工作已經告一段落。
+經過數天的開發與測試，我很高興地宣佈Tidy的非官方Snap軟體包的打包工作已經告一段落。
 
 https://snapcraft.io/tidy-brlin
 
