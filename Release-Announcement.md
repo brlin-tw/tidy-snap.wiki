@@ -48,9 +48,9 @@ or create a new topic under `snap` category in the Snapcraft Forums
 
 https://snapcraft.io/tidy-brlin
 
-[Tidy，或是HTML Tidy](http://www.html-tidy.org)是一個由Dave Raggett等人所開發的HTML標記文件解析與美化器，[insert introduction here]。
+[Tidy，或是HTML Tidy](http://www.html-tidy.org)是一個由Dave Raggett等人所開發的HTML標記文件解析與美化器，它能夠檢查HTML/XML標記語言文件的正確性並以它精細的客製化設定選項來進行標記美化。
 
-[Motivation of snapping the application]。[Additional information about the snap]。
+將Tidy打包為Snap軟體包的主要動機為其在Ubuntu 16.04上所提供的版本為截至2009年末非常老的舊式版本。此應用在其後被大規模地改進，甚至使用了不同的發行版號式樣跟來源碼管理系統。此Snap軟體包提供了[Motivation of snapping the application]。[Additional information about the snap]。
 
 我們目前正在讓這份成果貢獻至[Project]上游，應在近期內就會有結果，敬請[一同關注]()！
 
