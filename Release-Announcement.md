@@ -1,4 +1,4 @@
-# Unofficial Snap Packaging for Tidy: HTML parser and pretty printer. The grand daddy of HTML tools
+# Unofficial Snap Packaging for Tidy: HTML parser and pretty printer. The grand daddy of HTML tools<br>Tidy的非官方Snap軟體包：HTML標記文件的解析、驗證與美化器
 ## Maintainence Links ##
 * [x] [Snapcraft Forums](https://forum.snapcraft.io/t/unofficial-snap-packaging-for-tidy-html-parser-and-pretty-printer-the-grand-daddy-of-html-tools/6976)
 * [ ] [PTT #Linux](http://term.ptt.cc)
