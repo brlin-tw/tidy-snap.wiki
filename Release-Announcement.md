@@ -1,7 +1,7 @@
 # Unofficial Snap Packaging for Tidy: HTML parser and pretty printer. The grand daddy of HTML tools<br>Tidy的非官方Snap軟體包：HTML標記文件的解析、驗證與美化器
 ## Maintainence Links ##
 * [x] [Snapcraft Forums](https://forum.snapcraft.io/t/unofficial-snap-packaging-for-tidy-html-parser-and-pretty-printer-the-grand-daddy-of-html-tools/6976)
-* [ ] [PTT #Linux](http://term.ptt.cc)
+* [x] [PTT #Linux](https://www.ptt.cc/bbs/Linux/M.1534932008.A.A3E.html)
 * [x] [Ubuntu Forums](https://ubuntuforums.org/showthread.php?t=2399140)
 * [x] [Ubuntu 正體中文社團](https://www.facebook.com/groups/ubuntu.zh.hant/permalink/2206539439401366/)
 * [x] [Ubuntu 正體中文站](https://www.ubuntu-tw.org/modules/newbb/viewtopic.php?topic_id=107780)
