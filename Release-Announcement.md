@@ -1,9 +1,9 @@
 ## Maintainence Links ##
 * [x] [Snapcraft Forums](https://forum.snapcraft.io/t/unofficial-snap-packaging-for-tidy-html-parser-and-pretty-printer-the-grand-daddy-of-html-tools/6976)
-* [ ] [PTT #Linux]()
-* [ ] [Ubuntu Forums]()
-* [ ] [Ubuntu 正體中文社團]()
-* [ ] [Ubuntu 正體中文站]()
+* [ ] [PTT #Linux](http://term.ptt.cc)
+* [ ] [Ubuntu Forums](https://ubuntuforums.org)
+* [ ] [Ubuntu 正體中文社團](https://www.facebook.com/groups/ubuntu.zh.hant)
+* [ ] [Ubuntu 正體中文站](https://www.ubuntu-tw.org)
 
 ## English ##
 After days of development and testing, I am thrilled to announce that the unofficial packaging work of Tidy has finally reached its end.
