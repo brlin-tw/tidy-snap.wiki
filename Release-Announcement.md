@@ -2,7 +2,7 @@
 ## Maintainence Links ##
 * [x] [Snapcraft Forums](https://forum.snapcraft.io/t/unofficial-snap-packaging-for-tidy-html-parser-and-pretty-printer-the-grand-daddy-of-html-tools/6976)
 * [ ] [PTT #Linux](http://term.ptt.cc)
-* [ ] [Ubuntu Forums](https://ubuntuforums.org)
+* [x] [Ubuntu Forums](https://ubuntuforums.org/showthread.php?t=2399140)
 * [x] [Ubuntu 正體中文社團](https://www.facebook.com/groups/ubuntu.zh.hant/permalink/2206539439401366/)
 * [x] [Ubuntu 正體中文站](https://www.ubuntu-tw.org/modules/newbb/viewtopic.php?topic_id=107780)
 
