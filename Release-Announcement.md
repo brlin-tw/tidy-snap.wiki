@@ -50,29 +50,29 @@ https://snapcraft.io/tidy-brlin
 
 [Tidy，或是HTML Tidy](http://www.html-tidy.org)是一個由Dave Raggett等人所開發的HTML標記文件解析與美化器，它能夠檢查HTML/XML標記語言文件的正確性並以它精細的客製化設定選項來進行標記美化。
 
-將Tidy打包為Snap軟體包的主要動機為其在Ubuntu 16.04上所提供的版本為截至2009年末非常老的舊式版本。此應用在其後被大規模地改進，甚至使用了不同的發行版號式樣跟來源碼管理系統。此Snap軟體包提供了[Motivation of snapping the application]。[Additional information about the snap]。
+將Tidy打包為Snap軟體包的主要動機為其在Ubuntu 16.04上所提供的版本為截至2009年末非常老的舊式版本。此應用在其後被大規模地改進，甚至使用了不同的發行版號式樣跟來源碼管理系統。此Snap軟體包於 stable 和 beta 頻道提供了最近期的官方與開發中 next 分支釋出版本的 `tidy` 命令列工具程式。
 
-我們目前正在讓這份成果貢獻至[Project]上游，應在近期內就會有結果，敬請[一同關注]()！
+我們目前正在讓這份成果貢獻至Tidy上游，敬請[一同關注](https://github.com/htacg/tidy-html5/issues/748)！
 
 ### 如何安裝 ###
 ```
-# 安裝Snap軟體
-sudo snap install _snap_name_
+# 安裝Snap軟體 #
+sudo snap install tidy-brlin
 
-# 將Snap軟體連接到選用界面
-## removable-media：用於存取位於 `/media/*` 與 `/run/media/*` 中的Git版控庫
-sudo snap connect _snap_name_:removable-media
+# 將Snap軟體連接到選用界面 #
+## `removable-media`：用於存取位於 `/media/*` 與 `/run/media/*` 中的檔案
+sudo snap connect tidy-brlin:removable-media
 ```
 
 ### 相關連結 ###
 * 打包食譜來源碼  
-  <https://github.com/_repo__owner_id__/_repo__id__>
+  <https://github.com/Lin-Buo-Ren/tidy-snap>
 * 上游專案  
-  <https://example.com/upstream-project-url>
+  <http://html-tidy.org>
 
 ### 支援 ###
 請參閱本專案的議題追蹤系統  
-<https://github.com/_repo__owner_id__/_repo__id__/issues>
+<https://github.com/Lin-Buo-Ren/tidy-snap/issues>
 
 或是到 Snapcraft 論壇的 snap 主題類別中建檔新主題  
 <https://forum.snapcraft.io>
