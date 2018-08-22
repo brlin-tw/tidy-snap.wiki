@@ -1,5 +1,5 @@
 ## Maintainence Links ##
-* [ ] [Snapcraft Forums]()
+* [x] [Snapcraft Forums](https://forum.snapcraft.io/t/unofficial-snap-packaging-for-tidy-html-parser-and-pretty-printer-the-grand-daddy-of-html-tools/6976)
 * [ ] [PTT #Linux]()
 * [ ] [Ubuntu Forums]()
 * [ ] [Ubuntu 正體中文社團]()
@@ -10,32 +10,32 @@ After days of development and testing, I am thrilled to announce that the unoffi
 
 <https://snapcraft.io/tidy-brlin>
 
-Tidy, or HTML Tidy, is an HTML parser and pretty printer developed by Dave Raggett et. al., it can validate HTML/XML documents and beautify it with fine-grained customization.
+[Tidy, or HTML Tidy](http://www.html-tidy.org), is an HTML parser and pretty printer developed by Dave Raggett et. al., it can validate HTML/XML documents and beautify it with fine-grained customization options.
 
-[Motivation of snapping the application].  [Additional information about the snap].
+The main motivation of packaging Tidy as a snap is that the version shipped in Ubuntu 16.04 is a very old legacy version dated in late 2009, the application has been greatly improved since then and even uses a different version scheme and SCM system.  This snap provides the latest official and development(next) release of the `tidy` command-line utility in the stable and beta channels.
 
-[Info about the upstreaming process].
+We are now in the process of contributing this work back to the upstream, [stay tuned](https://github.com/htacg/tidy-html5/issues/748) for more updates!
 
 ### How to Install ###
 ```
 # Install Snap #
-sudo snap install _snap_name_
+sudo snap install tidy-brlin
 
 # Connect the Snap to Optional Interfaces #
 ## removable-media: For accessing files under `/media/*` and `/run/media/*`
-sudo snap connect _snap_name_:removable-media
+sudo snap connect tidy-brlin:removable-media
 
 ```
 
 ### Related Links ###
 * Packaging recipe source code  
-  <https://github.com/_repo_owner_id_/_repo_id_>
+  <https://github.com/Lin-Buo-Ren/tidy-snap>
 * Upstream project  
-  <https://example.com/upstream-project-url>
+  <http://html-tidy.org>
 
 ### Support ###
 Please refer our project's issue tracker  
-<https://github.com/_repo_owner_id_/_repo_id_/issues>
+<https://github.com/Lin-Buo-Ren/tidy-snap/issues>
 
 or create a new topic under `snap` category in the Snapcraft Forums  
 <https://forum.snapcraft.io>
@@ -44,11 +44,11 @@ or create a new topic under `snap` category in the Snapcraft Forums
 <https://forum.snapcraft.io/t/join-snapcrafters/1325>
 
 ## Taiwanese Chinese ##
-經過數週的開發與測試，我很高興地宣佈[Project]的非官方Snap軟體包的打包工作已經告一段落。
+經過數週的開發與測試，我很高興地宣佈Tidy的非官方Snap軟體包的打包工作已經告一段落。
 
-https://snapcraft.io/_snap_name_
+https://snapcraft.io/tidy-brlin
 
-[Project]是一個由[Lead Developer]等人所開發的[Project Summary]，[insert introduction here]。
+[Tidy，或是HTML Tidy](http://www.html-tidy.org)是一個由Dave Raggett等人所開發的HTML標記文件解析與美化器，[insert introduction here]。
 
 [Motivation of snapping the application]。[Additional information about the snap]。
 
