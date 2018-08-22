@@ -4,7 +4,7 @@
 * [ ] [PTT #Linux](http://term.ptt.cc)
 * [ ] [Ubuntu Forums](https://ubuntuforums.org)
 * [x] [Ubuntu 正體中文社團](https://www.facebook.com/groups/ubuntu.zh.hant/permalink/2206539439401366/)
-* [ ] [Ubuntu 正體中文站](https://www.ubuntu-tw.org)
+* [x] [Ubuntu 正體中文站](https://www.ubuntu-tw.org/modules/newbb/viewtopic.php?topic_id=107780)
 
 ## English ##
 After days of development and testing, I am thrilled to announce that the unofficial packaging work of Tidy has finally reached its end.
