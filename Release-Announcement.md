@@ -10,7 +10,7 @@ After days of development and testing, I am thrilled to announce that the unoffi
 
 <https://snapcraft.io/tidy-brlin>
 
-[Tidy, or HTML Tidy](http://www.html-tidy.org), is an HTML parser and pretty printer developed by Dave Raggett et. al., it can validate HTML/XML documents and beautify it with fine-grained customization options.
+[Tidy, or HTML Tidy](http://www.html-tidy.org), is an HTML parser, validator and pretty printer developed by Dave Raggett et. al., it can validate HTML/XML documents and beautify it with fine-grained customization options.
 
 The main motivation of packaging Tidy as a snap is that the version shipped in Ubuntu 16.04 is a very old legacy version dated in late 2009, the application has been greatly improved since then and even uses a different version scheme and SCM system.  This snap provides the latest official and development(next) release of the `tidy` command-line utility in the stable and beta channels.
 
@@ -48,9 +48,9 @@ or create a new topic under `snap` category in the Snapcraft Forums
 
 https://snapcraft.io/tidy-brlin
 
-[Tidy，或是HTML Tidy](http://www.html-tidy.org)是一個由Dave Raggett等人所開發的HTML標記文件解析與美化器，它能夠檢查HTML/XML標記語言文件的正確性並以它精細的客製化設定選項來進行標記美化。
+[Tidy，或是HTML Tidy](http://www.html-tidy.org)是一個由Dave Raggett等人所開發的HTML標記文件解析、驗證與美化器，它能夠檢查HTML/XML標記語言文件的正確性並以它精細的客製化設定選項來進行標記美化。
 
-將Tidy打包為Snap軟體包的主要動機為其在Ubuntu 16.04上所提供的版本為截至2009年末非常老的舊式版本。此應用在其後被大規模地改進，甚至使用了不同的發行版號式樣跟來源碼管理系統。此Snap軟體包於 stable 和 beta 頻道提供了最近期的官方與開發中 next 分支釋出版本的 `tidy` 命令列工具程式。
+將Tidy打包為Snap軟體包的主要動機為其在Ubuntu 16.04上所提供的版本為截至2009年末非常老的舊式版本。此應用在其之後被大規模地改進，甚至使用了不同的發行版號式樣跟來源碼管理系統。此Snap軟體包於 stable 和 beta 頻道提供了最近期的官方與開發中 next 分支釋出版本的 `tidy` 命令列工具程式。
 
 我們目前正在讓這份成果貢獻至Tidy上游，敬請[一同關注](https://github.com/htacg/tidy-html5/issues/748)！
 
