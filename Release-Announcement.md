@@ -9,7 +9,7 @@
 ## English ##
 After days of development and testing, I am thrilled to announce that the unofficial packaging work of Tidy has finally reached its end.
 
-<https://snapcraft.io/tidy-brlin>
+<https://snapcraft.io/tidy>
 
 [Tidy, or HTML Tidy](http://www.html-tidy.org), is an HTML parser, validator and pretty printer developed by Dave Raggett et. al., it can validate HTML/XML documents and beautify it with fine-grained customization options.
 
@@ -20,11 +20,11 @@ We are now in the process of contributing this work back to the upstream, [stay 
 ### How to Install ###
 ```
 # Install Snap #
-sudo snap install tidy-brlin
+sudo snap install tidy
 
 # Connect the Snap to Optional Interfaces #
 ## removable-media: For accessing files under `/media/*` and `/run/media/*`
-sudo snap connect tidy-brlin:removable-media
+sudo snap connect tidy:removable-media
 
 ```
 
@@ -47,7 +47,7 @@ or create a new topic under `snap` category in the Snapcraft Forums
 ## Taiwanese Chinese ##
 經過數天的開發與測試，我很高興地宣佈Tidy的非官方Snap軟體包的打包工作已經告一段落。
 
-https://snapcraft.io/tidy-brlin
+https://snapcraft.io/tidy
 
 [Tidy，或是HTML Tidy](http://www.html-tidy.org)是一個由Dave Raggett等人所開發的HTML標記文件解析、驗證與美化器，它能夠檢查HTML/XML標記語言文件的正確性並以它精細的客製化設定選項來進行標記美化。
 
@@ -58,11 +58,11 @@ https://snapcraft.io/tidy-brlin
 ### 如何安裝 ###
 ```
 # 安裝Snap軟體 #
-sudo snap install tidy-brlin
+sudo snap install tidy
 
 # 將Snap軟體連接到選用界面 #
 ## `removable-media`：用於存取位於 `/media/*` 與 `/run/media/*` 中的檔案
-sudo snap connect tidy-brlin:removable-media
+sudo snap connect tidy:removable-media
 ```
 
 ### 相關連結 ###
